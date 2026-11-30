@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-FORTUNE = "The feed refreshes forever; you do not have to."
+FORTUNE = "Close the tab you keep reopening; the life you want is not behind it."
 
 
 def main() -> None:
